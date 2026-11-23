@@ -7,7 +7,7 @@
   - [설치파일](https://drive.google.com/file/d/19B6GUjWIL6gcKJASrNYnjeiLjlqqxDzr/view?usp=drive_link) <br><br>
 - 크롬 드라이버 각자 버전에 맞게 다운로드
   - 크롬 웹 브라우저 점(3) 도움말  >> Chrome 정보 확인
-  -  https://developer.chrome.com/docs/chromedriver/downloads?hl=ko
+  -  https://developer.chrome.com/docs/chromedriver/downloads?hl=ko <br><br>
 - 파이썬 공부 - 문제 풀기
    - [Python 300제](https://wikidocs.net/7014) <br><br>
 
